@@ -7,7 +7,7 @@
   {
     "name": "OSS Inventory",
     "description": "OSS contract stock availability and inventory movement",
-    "embed_url": ""
+    "embed_url": "https://app.powerbi.com/reportEmbed?reportId=f6bfab25-5907-4bfa-a1a5-f51479eea364&autoAuth=true&ctid=8fc3a567-1ee8-4994-809c-49f50cdb6d48&actionBarEnabled=true&reportCopilotInEmbed=true"
   },
   {
     "name": "OEM SLA Performance",
