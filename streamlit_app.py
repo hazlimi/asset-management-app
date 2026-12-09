@@ -37,6 +37,7 @@ REPORT_TYPES = {
     "oem": ("SUPPLIER PERFORMANCE", "📈", "#8b5cf6"),
     "cabin": ("CABIN OPERATIONS", "🛠️", "#f59e0b"),
     "repair": ("REPAIR OPERATIONS", "🔧", "#ef7188"),
+    "boeing": ("CONSIGNMENT STOCK", "📦", "#0891b2"),
 }
 
 
