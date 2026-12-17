@@ -32,7 +32,7 @@
   {
     "name": "Boeing Consignment Stock Monitoring",
     "description": "Monitor Boeing consignment inventory, safety stock, critical parts, shortages and stock coverage",
-    "embed_url": ""
+    "embed_url": "<iframe title="Boeing safety stock" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=43da8720-4afa-4235-b40e-3b119c9b3d0f&autoAuth=true&ctid=8fc3a567-1ee8-4994-809c-49f50cdb6d48&actionBarEnabled=true&reportCopilotInEmbed=true" frameborder="0" allowFullScreen="true"></iframe>"
   }
 
 ]
